@@ -1,0 +1,9 @@
+{
+  "name": "vibe-commerce",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce cart on Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Ready to deploy'"
+  }
+}
